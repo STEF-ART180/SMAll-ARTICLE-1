@@ -1,0 +1,59 @@
+body {
+
+
+background-color: antiquewhite;
+display: flex;
+align-items: center;
+justify-content: space-between;
+
+}
+
+.sig {
+
+    font-size: smaller;
+    font-style: italic;
+    background-color: rgb(163, 77, 77);
+    text-align: center;
+
+    
+}
+
+h1 {
+
+    text-align: center;
+
+}
+
+h3 {
+
+    
+
+}
+
+.art1 {
+
+
+
+
+}
+
+.art2 {
+
+
+
+
+}
+
+.art3 {
+
+
+
+
+}
+
+.art4 {
+
+
+
+
+}
